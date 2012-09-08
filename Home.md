@@ -1,1 +1,1 @@
-Welcome to the fuelux wiki!
+To see some work ExactTarget has made available to our client base, please check out our [Developer Community](http://code.exacttarget.com/devcenter/home).
