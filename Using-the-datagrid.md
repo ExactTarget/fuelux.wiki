@@ -1,1 +1,17 @@
 # Using the datagrid
+
+The datagrid can be connected to any source of data by creating a Data Source that responds to the `columns` and `data` functions.
+
+## Data Source examples
+
+#### Static data already available on page
+
+See the [static data source we use for local testing](https://github.com/ExactTarget/fuelux/blob/master/sample/datasource.js) and [usage example](https://github.com/ExactTarget/fuelux/blob/8f192da91c3cfa06b76d3ca2de4156588540674e/index.html#L112-L138)
+
+#### Data available through an AJAX call
+
+See the Flickr API tutorial at http://dailyjs.com/2012/10/29/fuel-ux/
+
+#### Hybrid data source supporting both static and AJAX data
+
+See Gist [On-Demand AJAX DataSource for Fuel UX DataGrid](https://gist.github.com/btaylordesign/5381417) (thanks to [btaylordesign](https://github.com/btaylordesign) for the example)
