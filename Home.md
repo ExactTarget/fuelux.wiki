@@ -1,4 +1,4 @@
-# Fuel UX Wiki
+## Fuel UX Wiki Contents
 
 * **[Using Fuel UX](https://github.com/ExactTarget/fuelux/wiki/Using-Fuel-UX)**
 * **[Using the datagrid](https://github.com/ExactTarget/fuelux/wiki/Using-the-datagrid)**
