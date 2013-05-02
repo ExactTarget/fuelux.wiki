@@ -1,1 +1,8 @@
+# Fuel UX Wiki
+
+* **[Using Fuel UX](https://github.com/ExactTarget/fuelux/wiki/Using-Fuel-UX)**
+* **[Using the datagrid](https://github.com/ExactTarget/fuelux/wiki/Using-the-datagrid)**
+* **[Contributing to Fuel UX](https://github.com/ExactTarget/fuelux/wiki/Contributing-to-Fuel-UX)**
+* **[Installing grunt and PhantomJS](https://github.com/ExactTarget/fuelux/wiki/Installing-grunt-and-PhantomJS)**
+
 To see some work ExactTarget has made available to our client base, please check out our [Developer Community](http://code.exacttarget.com/devcenter/home).
