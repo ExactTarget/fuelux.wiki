@@ -10,7 +10,7 @@ See the [static data source we use for local testing](https://github.com/ExactTa
 
 #### Advanced static data source with dot notation for nested properties
 
-See https://gist.github.com/JoeHetfield/6239004 (Gist contains usage example)
+See Gist [NestedDataSource](https://gist.github.com/JoeHetfield/6239004) (thanks to [JoeHetfield](https://github.com/JoeHetfield) for the example)
 
 #### Data available through an AJAX call
 
