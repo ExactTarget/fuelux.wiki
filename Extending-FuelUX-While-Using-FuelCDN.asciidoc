@@ -1,6 +1,6 @@
 **Problem:** _"I want to use the FuelCDN version of FuelUX. But if I come across a bug that interferes with my project, I have to retain my own copy of FuelUX or wait for the bug fix to trickle down to the FuelCDN version. Not to mention if I want to add functionality..."_
 
-**Solution:** Extend FuelUX after its loaded:
+**Solution:** Extend FuelUX after it's loaded:
 
 [source,javascript]
 ----
