@@ -9,8 +9,8 @@ define(['fuelux'], function () {
 
 	var $ = require('jquery');
 
-	var fuelControl = $.fn.FUELUX_CONTROL.Constructor.prototype;
-	$.fn.extend(fuelControl, {
+	// change something with the data grid control
+	$.fn.extend($.fn.datagrid.Constructor.prototype, {
 		// adding methods
 		newMethod: function () { },
 
