@@ -1,3 +1,11 @@
+### Version 2.4.2 `2013-10-21`
+
+* Improved getting started documentation for AMD / Non-AMD and using individual controls
+* Moved release history from README to wiki
+* Fixed a bug with tree items overflowing their parent container
+* Fixed a datagrid issue where setting dataOptions.sortProperty did not alter the column headers to show the sorting.
+
+
 ### Version 2.4.1 `2013-10-11`
 
 * Fix disappearing borders in datagrid headers in IE on hover
