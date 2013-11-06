@@ -1,3 +1,23 @@
+### Version 2.5.0 `2013-11-06`
+
+* Standardized control boilerplate
+* Implemented noConflict in all controls
+* Removed “changed” trigger on first hover in Spinner
+* Added hidden input element to Select Control
+* Fixed input selection problem on Radio Control
+* Fixed scrolling to top of page when Checkbox or Radio clicked 
+* Wizard Control
+    * Allow for unlimited steps
+    * Added data attribute that disables navigation to previous steps
+    * Changed API initialization from “mousedown” to “mouseover”
+* **New Controls**
+    * Datepicker
+    * Scheduler
+    * Preloader (css only)
+
+
+
+
 ### Version 2.4.2 `2013-10-21`
 
 * Improved getting started documentation for AMD / Non-AMD and using individual controls
