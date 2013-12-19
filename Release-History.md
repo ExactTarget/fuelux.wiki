@@ -1,3 +1,15 @@
+### Version 2.5.1 `2013-12-19`
+
+* Pillbox Control
+    * Added remove event
+    * Added add event
+* Datepicker Control
+    * Can be initialized with null date
+    * Date parsing is now done with Moment.js
+        * Moment.JS can be loaded via require or via global namespace
+* Select Control
+    * Fixed sizing issue when "fuelux" CSS class was not on html tag
+
 ### Version 2.5.0 `2013-11-06`
 
 * Standardized control boilerplate
