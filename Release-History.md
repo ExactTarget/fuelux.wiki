@@ -1,3 +1,13 @@
+### Version 2.5.2 `2014-1-10`
+
+* Better Bower support
+    * Now brings in just the dist folder instead of the entire repo
+* Loader bugfix
+    * Removes "moment not defined" error
+* Spinner Control
+    * Fixed problems with floating-point step values
+* HDPI support for fuelux icons
+
 ### Version 2.5.1 `2013-12-19`
 
 * Pillbox Control
