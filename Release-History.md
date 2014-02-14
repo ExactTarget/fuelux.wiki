@@ -1,3 +1,17 @@
+### Version 2.6.0 `2014-2-14`
+
+* NEW FEATURE! Row selection for the datagrid control
+    * enableSelect option enables single row selection
+    * multiSelect option enables multiple rows to be selected
+    * itemSelected & itemDeselected events for when rows are selected/deselected
+* Added border to wizard content by default
+* Checkbox bug fix
+* Radio bug fix
+* Datepicker performance improvements
+* Documented "highlight" class for checkbox / radio control, used to modify appearance
+* Better documentation for checkbox, pillbox, and radio controls
+    * Reveals previously undocumented useful functions
+
 ### Version 2.5.2 `2014-1-10`
 
 * Better Bower support
