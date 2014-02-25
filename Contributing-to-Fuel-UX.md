@@ -10,7 +10,7 @@
 1. Push to your GitHub repo, using --force if you have rebased
 1. Submit a pull request to the latest working branch. For help, see [GitHub help](https://help.github.com/articles/using-pull-requests)
     * If you're editing something on version 2.6.0, then the branch you submit your pull request to would be 2.6.1 (if they are bug fixes).
-    * If you're planning on making major or minor changes, please contact the maintainers (@kevinparkerson, @interactivellama, or @vernak2539) and they will help you get the proper working branch created.
+    * If you're planning on making major or minor changes, please contact the maintainers ([@kevinparkerson](https://github.com/kevinparkerson), [@interactivellama](https://github.com/interactivellama), or [@vernak2539](https://github.com/vernak2539)) and they will help you get the proper working branch created.
 
 ### More help with squashing git commits
 
