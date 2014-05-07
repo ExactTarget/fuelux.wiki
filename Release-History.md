@@ -1,3 +1,15 @@
+### Version 2.6.1 `2014-5-7`
+
+Small Features:
+* Spinner supports keyboard arrow up/down presses.
+* Custom column rendering at the cell level for datagrid
+
+Fixes:
+* Datepicker blackout functionality fixed
+* Fixed issue-396 "Changed" Event on Fuel UX Wizard returns "data" as undefined. It now returns currentStep
+* Datagrid tests no longer fail :)
+* Datepicker test bugfix
+
 ### Version 2.6.0 `2014-2-14`
 
 * NEW FEATURE! Row selection for the datagrid control
