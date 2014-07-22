@@ -22,4 +22,4 @@ See Gist [NestedAjaxDataSource](https://gist.github.com/ceokot/6331117) (thanks 
 
 #### Hybrid data source supporting both static and AJAX data
 
-See Gist [On-Demand AJAX DataSource for Fuel UX DataGrid](https://gist.github.com/btaylordesign/5381417) (thanks to [btaylordesign](https://github.com/btaylordesign) for the example)
+See Gist [On-Demand AJAX DataSource for Fuel UX DataGrid](https://gist.github.com/btaylordesign/5381417) (broken) (thanks to [btaylordesign](https://github.com/btaylordesign) for the example) ( Mirror by alsoicode, https://gist.github.com/alsoicode/5381417 )
