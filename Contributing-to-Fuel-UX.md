@@ -19,6 +19,6 @@
 
 ### Philosophy for building JavaScript controls
 
-The Bootstrap repo contained an excellent writeup on the design and thinking that went into building Bootstrap controls.  Fuel UX follows this same philosophy.  Click the link below to read about it.
+The Bootstrap repo contained an excellent writeup on the design and thinking that went into building Bootstrap controls.  Fuel UX follows a similar philosophy.  Click the link below to read about it.
 
 https://github.com/twitter/bootstrap/blob/5df1e2c00a295c45db7fa75dba333dc9464b128c/js/README.md
