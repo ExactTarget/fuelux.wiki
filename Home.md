@@ -6,4 +6,4 @@
 * **[Extending Fuel UX while using the CDN](https://github.com/ExactTarget/fuelux/wiki/Extending-FuelUX-While-Using-FuelCDN)**
 * **[Using the datagrid](https://github.com/ExactTarget/fuelux/wiki/Using-the-datagrid)**
 
-To see some work ExactTarget has made available to our client base, please check out our [Developer Community](http://code.exacttarget.com/devcenter/home).
+To see some work ExactTarget has made available to our client base, please check out our [Developer Community](http://code.exacttarget.com/).
