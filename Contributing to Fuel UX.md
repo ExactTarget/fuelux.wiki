@@ -1,6 +1,6 @@
 ### Basic steps
 
-1. Before writing code, we suggest you [search for issues](https://github.com/ExactTarget/fuelux/issues?state=open) or [create a new one](https://github.com/ExactTarget/fuelux/issues/new) to confirm where your contribution fits into our roadmap. 
+1. Before writing code for a new feature, we suggest you [search for issues](https://github.com/ExactTarget/fuelux/issues?state=open) or [create a new one](https://github.com/ExactTarget/fuelux/issues/new) to confirm where your contribution fits into our roadmap. 
 1. [Fork the Fuel UX repository](https://github.com/ExactTarget/fuelux/fork).
 1. Make your changes, being sure to add unit tests for new or changed functionality,
 1. Run the appropriate grunt tasks lint and test your changes (see the Gruntfile.js for tasks, see [our style guide](https://github.com/ExactTarget/javascript) for lint errors/warnings).
