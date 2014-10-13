@@ -9,7 +9,7 @@
 1. Please use as few commits as possible, rebase and squash into a single commit if possible.
 1. Push to your GitHub repo, using --force if you have rebased.
 1. Submit a pull request to master. For help, see [GitHub help](https://help.github.com/articles/using-pull-requests).
-    * New features: If you are planning on making major or significant minor changes, please contact the maintainers ([@kevinparkerson](https://github.com/kevinparkerson), [@interactivellama](https://github.com/interactivellama), or [@vernak2539](https://github.com/vernak2539)) and they will help you get the proper working branch created.
+    * New features: If you are planning on making major or significant minor changes, please contact the maintainers ([@kevinparkerson](https://github.com/kevinparkerson), [@interactivellama](https://github.com/interactivellama), or [@vernak2539](https://github.com/vernak2539)).
 
 ### More help with squashing git commits
 
