@@ -5,7 +5,7 @@
 1. Make your changes, being sure to add unit tests for new or changed functionality,
 1. Run the appropriate grunt tasks, lint, and test your changes (see the Gruntfile.js for tasks, see [our style guide](https://github.com/ExactTarget/javascript) for lint errors/warnings).
 1. Update your fork with the latest code from Fuel UX, merging as necessary.
-1. Commit your changes. Please do not commit files within the ````dist/```` folder, but you will still want to run 'grunt' to build the files for any local testing. Project maintainers will run builds as needed and push to the master branch.
+1. Commit your changes. *Please do not commit files within the ````dist/```` folder,* but you will still want to run 'grunt' to build the files for any local testing. Project maintainers will run builds as needed and push to the master branch.
 1. Please use as few commits as possible, rebase and squash into a single commit if possible.
 1. Push to your GitHub repo, using --force if you have rebased.
 1. Submit a pull request to master. For help, see [GitHub help](https://help.github.com/articles/using-pull-requests).
