@@ -1,3 +1,6 @@
+### Version 3.x
+Please review [Release notes](https://github.com/ExactTarget/fuelux/releases).
+
 ### Version 2.6.1 `2014-5-7`
 
 Small Features:
