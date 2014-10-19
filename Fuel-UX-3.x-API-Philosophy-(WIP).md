@@ -1,6 +1,6 @@
 **[WORK IN PROGRESS--This page may NOT be accurate!]**
 
-These are the high-level design rules which guide the development of Fuel UX's plugin APIs.
+This a draft proposal for high-level design rules which guide the development of Fuel UX's plugin APIs.
 
 ---
 
