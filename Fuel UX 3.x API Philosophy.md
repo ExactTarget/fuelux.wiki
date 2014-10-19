@@ -1,6 +1,6 @@
 **[WORK IN PROGRESS--This page may NOT be accurate!]**
 
-This a draft proposal for high-level design rules which guide the development of Fuel UX's plugin APIs.
+This a draft proposal for high-level design rules which guide the development of Fuel UX's plugin APIs and is modeled after [2.0 BOOTSTRAP JS PHILOSOPHY](https://github.com/twbs/bootstrap/blob/5df1e2c00a295c45db7fa75dba333dc9464b128c/js/README.md)
 
 ---
 
