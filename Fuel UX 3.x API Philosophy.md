@@ -22,7 +22,7 @@ All methods should accept an optional options object, a string which targets a p
 
 ### DATA-ATTRIBUTE API
 
-We believe you should be able to use some plugin options provided by Fuel UX through the markup API without writing a single line of JavaScript. Unlike Bootstrap, due to the need to datasources and the library's goal of being lightweight, data-attribute APIs are second-class APIs and only offer a few convenience options.
+We believe you should be able to use some plugin options provided by Fuel UX through the markup API without writing a single line of JavaScript. Unlike Bootstrap, due to the need to use datasources and the library's goal of being lightweight, data-attribute APIs are second-class APIs and only offer a few convenience options.
 
 ---
 
