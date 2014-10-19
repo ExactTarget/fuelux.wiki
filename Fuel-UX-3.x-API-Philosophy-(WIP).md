@@ -1,4 +1,3 @@
-## Fuel UX 3.x API PHILOSOPHY
 [WORK IN PROGRESS--This page may not be accurate!]
 
 These are the high-level design rules which guide the development of Fuel UX's plugin APIs.
