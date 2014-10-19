@@ -1,4 +1,4 @@
-[WORK IN PROGRESS--This page may not be accurate!]
+*[WORK IN PROGRESS--This page may NOT be accurate!]*
 
 These are the high-level design rules which guide the development of Fuel UX's plugin APIs.
 
