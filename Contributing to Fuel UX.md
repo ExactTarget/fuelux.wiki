@@ -23,3 +23,6 @@
 ### Philosophy for building JavaScript controls
 
 The Bootstrap repository contained an [excellent writeup on the design and thinking](https://github.com/twitter/bootstrap/blob/5df1e2c00a295c45db7fa75dba333dc9464b128c/js/README.md) that went into building Bootstrap controls. Fuel UX follows a similar philosophy.
+
+### Closing issues from pull request merges
+[How to close an issue from a pull request](https://help.github.com/articles/closing-issues-via-commit-messages/)
