@@ -1,0 +1,1 @@
+Please see the following 2 snippets of the repeater control.  The first example is bound to a static datasource (manipulated using underscore).  The second examples retrieves its data from an API call.
