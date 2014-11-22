@@ -2,8 +2,7 @@
 
 Before writing code for a new feature, please [search for issues](https://github.com/ExactTarget/fuelux/issues?state=open) or [create a new one](https://github.com/ExactTarget/fuelux/issues/new) to confirm where your contribution fits into our roadmap.
 
-1. [Fork the Fuel UX repository](https://github.com/ExactTarget/fuelux/fork) and make your changes.
-    * Add unit tests for new or changed functionality. Unit tests are found in `/test`.
+1. [Fork the Fuel UX repository](https://github.com/ExactTarget/fuelux/fork) and make your changes. Please add unit tests for new or changed functionality. Unit tests are found in `/test`.
 1. Run `grunt` to lint and unit test your changes 
     * See [our style guide](https://github.com/ExactTarget/javascript) for lint errors/warnings)
     * Run `grunt serve` and visit `http://localhost:8000/test/fuelux.html` for information on failing unit tests.
