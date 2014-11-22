@@ -1,46 +1,46 @@
-Before releasing, ensure that you're on the master branch.  Run all tests and ensure that they pass with `grunt`. 
+1. Update GitHub issue tracker for release.
+      * Create a milestone in GitHub for the NEXT version.
+      * Move any open tickets for released version to the next version.
+      * Mark the current release milestone as closed.
 
-1. Update the package.json using semver `{major}.{minor}.{bugfix}`
+1. Ensure that you are in the `master` branch.
+
+1. Update the package.json and bower.json using semver `{major}.{minor}.{bugfix}` with `grunt bump:patch` or `grunt bump:minor`
     - *this package version number* 
     - *any of its dependencies' versions*
 
-1. Run `grunt` on master to generate `dist` folder. Visually check that `dist` file banners have the new version. Use `release x.x.x` as commit message.
+1. Run all tests and ensure that they pass with `grunt release` and `grunt travicci`. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
 
-1. Upload contents of `dist` folder to Fuel CDN server.
+1. Upload contents of `dist` folder to Fuel CDN server with FTP.
 
-1. Update links to files in README.
+1. Update links to files in `README.md` and `DETAILS.md` (if it exists).
 
-1. Push to master.
+1. Push to `origin:master`.
 
 1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin x.x.x`
 
 1. Write release notes (see below).
 
-1. Update [Fuel UX controls documentation](http://getfuelux.com/) found in the `gh-pages` branch.
-
-1. Fix GitHub issue tracker to know about the release
-      * Create a milestone in GitHub for the NEXT version.
-      * Move any open tickets for released version to the next version.
-      * Mark the milestone as closed.
+1. Update [Fuel UX documentation](http://getfuelux.com/) found in Fuel UX's `gh-pages` branch.
 
 1. Announce
   * Tweet via @ETfuel account
 
 ##Release Notes
-Write Github [release notes](https://github.com/exacttarget/fuelux/tags) for the tag, using this template:
+Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
 - Pull Requests within milestone
-    - `https://github.com/exacttarget/fuelux/issues?q=milestone:x.x.x+is:pr`
+    - `https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr`
 
 (and anything important about this release)
 
 ### New Features and improvements
 
-(#pull-request-number and a human-readable description of the pull request, usually the pull request title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here. Be sure to include the name of the controls modified at the end in brackets.)
+(#ticketnumber and a human-readable description of the pull request, usually the pull request title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here. Be sure to include the name of the controls modified at the end in brackets.)
 
     #700 - deselected and selected events added [tree] 
 
-### Bug Fixes
+###  Bug Fixes
 
 ### Upgrade Notes
 
