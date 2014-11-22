@@ -9,6 +9,7 @@
     * See [our style guide](https://github.com/ExactTarget/javascript) for lint errors/warnings)
     * Run `grunt server` and visit [http://localhost:8000/test/fuelux.html](http://localhost:8000/test/fuelux.html) to see more information about failing qunit unit tests and/or to visually confirm your unit tests ran and worked.
 1. [Sync your fork](https://help.github.com/articles/syncing-a-fork/) with the latest code from Fuel UX, merging as necessary
+1. If you are new to git, please review [our git conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions)
 1. Commit your changes. *Please do not commit files within the ````dist/```` folder, project maintainers will run builds as needed and push to the master branch*
 1. Please use as few commits as possible, rebase and squash into a single commit if it makes sense to
 1. Push to your GitHub repo, using --force if you have rebased
