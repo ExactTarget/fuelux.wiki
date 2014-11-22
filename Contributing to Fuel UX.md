@@ -8,7 +8,7 @@ Before writing code for a new feature, please [search for issues](https://github
     * Run `grunt serve` and visit `http://localhost:8000/test/fuelux.html` for information on failing unit tests.
 1. [Sync your fork](https://help.github.com/articles/syncing-a-fork/) with the upstream repo.
 1. Commit your changes. Please do not commit files within ````/dist````. Rebase and squash into a single commit if it makes sense to. If you are new to git, please review [our git commit conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions)
-1. Push to your forked repo and submit a pull request to master. For help, see [GitHub help](https://help.github.com/articles/using-pull-requests)
+1. Push to your forked repo and submit a pull request to master. For help, visit GitHub's [using pull requests](https://help.github.com/articles/using-pull-requests)
 
 ### Help with squashing git commits
 
