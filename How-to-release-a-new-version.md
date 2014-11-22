@@ -1,19 +1,17 @@
 1. Update GitHub issue tracker for release.
-      * Create a milestone in GitHub for the NEXT version.
+      * Create a milestone in GitHub for the next version.
       * Move any open tickets for released version to the next version.
       * Mark the current release milestone as closed.
 
 1. Ensure that you are in the `master` branch.
 
-1. Update the package.json and bower.json using semver `{major}.{minor}.{bugfix}` with `grunt bump:patch` or `grunt bump:minor`
-    - *this package version number* 
-    - *any of its dependencies' versions*
+1. Update the package.json and bower.json using semver `{major}.{minor}.{bugfix}` with `grunt bump:patch` or `grunt bump:minor` AND any of it's package dependencies.
+
+1. Update version numbers within links to files in `README.md` and `DETAILS.md` (if it exists).
 
 1. Run all tests and ensure that they pass with `grunt release` and `grunt travicci`. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
 
-1. Upload contents of `dist` folder to Fuel CDN server with FTP.
-
-1. Update links to files in `README.md` and `DETAILS.md` (if it exists).
+1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
 1. Push to `origin:master`.
 
@@ -34,7 +32,10 @@ Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags)
 
 (and anything important about this release)
 
-### New Features and improvements
+### Release type
+Specify if it is a feature, bug fix, or feature _and_ bug fix release.
+
+### New features and improvements
 
 (#ticketnumber and a human-readable description of the pull request, usually the pull request title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here. Be sure to include the name of the controls modified at the end in brackets.)
 
@@ -45,3 +46,14 @@ Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags)
 ### Upgrade Notes
 
 (anything special that needs to be called out)
+
+Starter release notes:
+```
+## Feature and bug fix release
+
+### New Features and enhancements
+
+###  Bug Fixes
+
+### Upgrade Notes
+```
