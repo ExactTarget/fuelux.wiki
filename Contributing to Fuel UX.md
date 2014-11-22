@@ -1,6 +1,6 @@
 ### Basic steps
 
-Before writing code for a new feature, we suggest you [search for issues](https://github.com/ExactTarget/fuelux/issues?state=open) or [create a new one](https://github.com/ExactTarget/fuelux/issues/new) to confirm where your contribution fits into our roadmap
+Before writing code for a new feature, please [search for issues](https://github.com/ExactTarget/fuelux/issues?state=open) or [create a new one](https://github.com/ExactTarget/fuelux/issues/new) to confirm where your contribution fits into our roadmap
 
 1. [Fork the Fuel UX repository](https://github.com/ExactTarget/fuelux/fork) and make your changes.
     * Add unit tests for new or changed functionality. Unit tests are found in `/test`.
