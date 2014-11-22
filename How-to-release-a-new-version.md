@@ -1,6 +1,6 @@
 1. Update GitHub issue tracker for release.
       * Create a milestone in GitHub for the next version.
-      * Move any open tickets for released version to the next version.
+      * Move any open tickets for the version being released to the next version.
       * Mark the current release milestone as closed.
 
 1. Ensure that you are in the `master` branch.
