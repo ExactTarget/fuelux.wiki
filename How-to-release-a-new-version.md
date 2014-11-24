@@ -15,6 +15,8 @@
 
 1. Push to `origin:master`.
 
+1. Checkout current major.x branch (example: 3.x) and merge master branch into it, then push changes
+
 1. Create tag locally. `git tag -a x.x.x`. Publish tag to Github: `git push origin x.x.x`
 
 1. Write release notes (see below).
