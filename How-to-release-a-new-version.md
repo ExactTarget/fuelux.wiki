@@ -9,7 +9,9 @@
 
 1. Update version numbers within links to files in `README.md` and `DETAILS.md` (if it exists).
 
-1. Run all tests and ensure that they pass with `grunt release` and `grunt travicci`. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
+1. Run all tests and ensure that they pass with `grunt release` and `grunt traviscisauce`. You will need `SAUCE_API_KEY.yml`.
+
+1. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
