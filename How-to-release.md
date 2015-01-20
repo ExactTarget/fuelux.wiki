@@ -15,13 +15,13 @@
 
 1. Push to `origin:master`.
 
-1. Checkout current major.x branch (example: 3.x) and merge master branch into it, then push changes to `origin`
+1. Checkout current major.x branch (example: 3.x) and merge master branch into it, then push changes to `origin`.
 
-1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push origin x.x.x`
+1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
 
 1. Write release notes (see below).
 
-1. Update [Fuel UX documentation](http://getfuelux.com/) found in Fuel UX's `gh-pages` branch.
+1. Pull the `gh-pages` branch and `bower install` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `origin`.
 
 1. Announce
   * Tweet via @ETfuel account
