@@ -1,6 +1,6 @@
 [optional] Update dependencies to latest version and test build process: [![devDependency Status](https://david-dm.org/exacttarget/fuelux/dev-status.svg)](https://david-dm.org/exacttarget/fuelux#info=devDependencies)
 
-###How to release
+##How to release
 
 1. Update GitHub issue tracker for release.
       * Create a milestone in GitHub for the next version.
