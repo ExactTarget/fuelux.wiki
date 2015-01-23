@@ -20,7 +20,7 @@
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
-1. Push to `origin:master`.
+1. Push to `origin:3.x`.
 
 1. Checkout current major.x branch (example: 3.x) and merge master branch into it, then push changes to `origin`.
 
