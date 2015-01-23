@@ -12,7 +12,7 @@
 1. `grunt release` or `grunt release --minor`
       * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. You will need `SAUCE_API_KEY.yml`.
 
-1. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
+1. `git add dist && git add *.md && git add *.json && git commit -m 'release x.x.x'`
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
