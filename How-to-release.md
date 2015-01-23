@@ -9,9 +9,8 @@
 
 1. Ensure that you are in the `master` branch.
 
-1. Run `grunt bump:patch` or `grunt bump:minor` to update the `package.json` and `bower.json` using semver.
-
-1. Run all tests and ensure that they pass with `grunt release`. This will update version numbers within markdown files. You will need `SAUCE_API_KEY.yml`.
+1. `grunt release` or `grunt release --minor`
+      * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. You will need `SAUCE_API_KEY.yml`.
 
 1. Visually check that `dist` file banners have the new version and commit. Use `release x.x.x` as commit message.
 
