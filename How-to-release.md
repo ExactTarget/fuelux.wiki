@@ -7,7 +7,11 @@
       * Bump any open tickets to the next version.
       * Mark the current release milestone as closed.
 
-1. Ensure that you are in the `master` branch.
+1. `git checkout master && git pull origin master`
+
+1. `git checkout 3.x && git pull origin:3.x`
+
+1. `git merge master`
 
 1. `grunt release` or `grunt release --minor`
       * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. Visually check that `dist` file banners have the new version and commit. You will need `SAUCE_API_KEY.yml`.
