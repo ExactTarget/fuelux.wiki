@@ -3,7 +3,7 @@
 * Pull down repo with changes. Instructions on how to do this will be directly below the comments in the PR "conversations" tab, to the left of the merge button. For more info, [view these instructions](https://help.github.com/articles/checking-out-pull-requests-locally/).
 * Check the index page (and/or dev.html page) to confirm control works, paying special attention to whether targeted bugfix and/or new feature works as expected.
 * Check inside the test folder and examine the control's qUnit tests, making sure any new features have appropriate unit tests.
-* Run `grunt serve`. Check to see that the qUnit tests pass in the terminal, then visit `http://localhost:8000/test/fuelux.html` in browser to confirm qUnit test pass in the browser. (this page can help debug failing unit tests)
+* Run `grunt serve` in the terminal. Check to see that the qUnit tests pass in the terminal, then visit `http://localhost:8000/test/fuelux.html` in browser to confirm qUnit test pass there as well. (this page can help debug failing unit tests)
 * Review the code itself via the "files changed" tab and/or your editor. Pay attention to the following items:
   * Make sure code adheres largely to the [styleguide](https://github.com/ExactTarget/javascript).
   * Event names must be namespaced appropriately. For bound events the naming convention is `{{eventName}}.fu.{{controlName}}`, for triggered events the naming convention is `{{eventNamePastTense}}.fu.{{controlName}}`
