@@ -1,6 +1,5 @@
 ## Fuel UX Wiki Contents
 
-* **[Release History](https://github.com/ExactTarget/fuelux/wiki/Release-History)**
 * **[Contributing to Fuel UX](https://github.com/ExactTarget/fuelux/wiki/Contributing-to-Fuel-UX)**
 * **[Fuel UX Git Conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions)**
 * **[Installing grunt and PhantomJS](https://github.com/ExactTarget/fuelux/wiki/Installing-grunt-and-PhantomJS)**
