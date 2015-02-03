@@ -1,5 +1,5 @@
 * Check to see PR follows [these conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions).
-* Ensure PR is linked to appropriate issue via "Fixes" comment. Ex: `Fixes #1234`
+* Ensure PR is linked to appropriate issue via "Fixes" comment in the PR description. Ex: `Fixes #1234`
 * Pull down repo with changes. Instructions on how to do this will be directly below the comments in the PR "conversations" tab, to the left of the merge button. For more info, [view these instructions](https://help.github.com/articles/checking-out-pull-requests-locally/).
 * Check the index page (and/or dev.html page) to confirm control works, paying special attention to whether targeted bugfix and/or new feature works as expected.
 * Check inside the test folder and examine the control's qUnit tests, making sure any new features have appropriate unit tests.
