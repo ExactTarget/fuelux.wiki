@@ -8,7 +8,7 @@
   * Make sure code adheres largely to the [styleguide](https://github.com/ExactTarget/javascript).
   * Event names must be namespaced appropriately. For bound events the naming convention is `{{eventName}}.fu.{{controlName}}`, for triggered events the naming convention is `{{eventNamePastTense}}.fu.{{controlName}}`
   * Check code for quality and efficiency.
-* Request changes to the code or additional unit tests if any issues are found.
+* Request changes to the code and/or additional unit tests if any issues are found.
 * If there are over 3 commits, request that the PR creator squash their commits. (instructions on [squashing commits with Git](http://davidwalsh.name/squash-commits-git) and [interactive rebasing with Webstorm](http://www.jetbrains.com/webstorm/help/interactive-rebase.html))
 * Ensure PR passes Travis build, re-running once or twice if it fails. Failure could be due to other issues, so determine whether the PR is responsible if failure occurs.
 * After completing all previous steps, if PR is ready to be merged go ahead and do so using the "merge pull request" button.
