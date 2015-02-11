@@ -1,3 +1,4 @@
+* Assign the PR to yourself.
 * Check to see PR follows [these conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions).
 * Ensure PR is linked to appropriate issue via "Fixes" comment in the PR description. Ex: `Fixes #1234`
 * Pull down repo with changes. Instructions on how to do this will be directly below the comments in the PR "conversations" tab, to the left of the merge button. For more info, [view these instructions](https://help.github.com/articles/checking-out-pull-requests-locally/).
