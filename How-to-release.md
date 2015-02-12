@@ -29,7 +29,7 @@
 1. Pull the `gh-pages` branch and `bower install` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `origin`.
 
 1. Announce
-  * Tweet via @ETfuel account
+  * Tweet via @FuelUX account
 
 ##Release Notes
 Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
