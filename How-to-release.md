@@ -1,4 +1,4 @@
-[optional] Update dependencies to latest version and test build process: [![devDependency Status](https://david-dm.org/exacttarget/fuelux/dev-status.svg)](https://david-dm.org/exacttarget/fuelux#info=devDependencies)
+[optional] Update dependencies to latest version and test build process: 
 
 ##How to release
 
