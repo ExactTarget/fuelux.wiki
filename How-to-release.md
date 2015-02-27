@@ -13,8 +13,8 @@
 
 1. `git merge master`
 
-1. `grunt release` or `grunt release --minor`
-      * Updates the `package.json` and `bower.json` using semver. This will build the `dist` folder and update version numbers within markdown files. You will need `SAUCE_API_KEY.yml`.
+1. `grunt release`
+      * Updates the `package.json`, `bower.json`, and markdown files with the version. This will build and run all tests on the `dist` folder (including SauceLabs cross browser testing). You will need `SAUCE_API_KEY.yml`.
 
 1. Check `dist` files visually to make sure comment banners have correct release version listed, and that .min files are minified as expected.
 
