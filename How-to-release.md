@@ -28,7 +28,7 @@
 
 1. Write release notes (see below).
 
-1. Pull the `gh-pages` branch and `bower install` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `origin`.
+1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `origin`.
 
 1. Announce
   * Tweet via @FuelUX account
