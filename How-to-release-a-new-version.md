@@ -7,9 +7,9 @@
       * Bump any open tickets to the next version.
       * Mark the current release milestone as closed.
 
-1. `git checkout master && git pull origin master`
+1. `git checkout master && git pull upstream master`
 
-1. `git checkout 3.x && git pull origin:3.x`
+1. `git checkout 3.x && git pull upstream:3.x`
 
 1. `git merge master`
 
@@ -22,13 +22,13 @@
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
-1. Push to `origin:3.x`.
+1. Push to `upstream:3.x`.
 
-1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
+1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push upstream x.x.x`. The tag commit should exist in the major.x branch.
 
 1. Write release notes (see below).
 
-1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `origin`.
+1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
 
 1. Announce
   * Tweet via @FuelUX account
