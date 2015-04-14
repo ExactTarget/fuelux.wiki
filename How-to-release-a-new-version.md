@@ -34,7 +34,11 @@
   * Tweet via @FuelUX account
 
 ##Release Notes
-[This Ruby gem](https://skywinder.github.io/github-changelog-generator/) may be helpful in writing release notes. Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
+[This Ruby gem](https://skywinder.github.io/github-changelog-generator/) may be helpful in writing release notes. 
+
+`github_changelog_generator --no-author --unreleased-only --compare-link`
+
+Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
 - Pull Requests within milestone
     - `https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr`
