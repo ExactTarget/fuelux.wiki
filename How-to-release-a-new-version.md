@@ -28,13 +28,13 @@
 
 1. Write release notes (see below).
 
-1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`. These [Ruby gem](https://skywinder.github.io/github-changelog-generator/) may be helpful.
+1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
 
 1. Announce
   * Tweet via @FuelUX account
 
 ##Release Notes
-Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
+[This Ruby gem](https://skywinder.github.io/github-changelog-generator/) may be helpful in writing release notes. Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
 - Pull Requests within milestone
     - `https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr`
