@@ -2,7 +2,7 @@ Here's a list of where Fuel UX can be found.
 
 ### Latest (v 3.*)
 * [Stack Overflow Questions](http://stackoverflow.com/questions/tagged/fuelux)
-* [bitHoud Repo Tracking](https://www.bithound.io/exacttarget/fuelux)
+* [bitHound Repo Tracking](https://www.bithound.io/exacttarget/fuelux)
 * [cdnjs](http://cdnjs.com/libraries/fuelux)
 * [YouTube Bootstrap Tutorial For Beginners](https://www.youtube.com/watch?v=GJOC2PsHsvg)
 * [Pairing w/ FormValidation plugin](http://formvalidation.io/examples/fuel-ux/)
