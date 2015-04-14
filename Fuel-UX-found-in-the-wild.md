@@ -1,0 +1,16 @@
+The community is continue building. Here's a list of where Fuel UX can be found.
+
+* [Stack Overflow Questions](http://stackoverflow.com/questions/tagged/fuelux)
+* [bitHoud Repo Tracking](https://www.bithound.io/exacttarget/fuelux)
+* [cdnjs](http://cdnjs.com/libraries/fuelux)
+
+
+### v 3.*
+* [Pairing w/ FormValidation plugin](http://formvalidation.io/examples/fuel-ux/)
+
+### v 2.*
+* [Pay Theme using Datagrid, Form Elements, and Wizard](https://wrapbootstrap.com/theme/adminflare-WB0246423)
+* [Tutorial from Middle Tier Dev](http://erjjones.github.io/blog/FuelUX-a-library-that-extends-twitter-bootstrap/)
+* [Bootply Include (bootstrap sandbox)](http://www.bootply.com/tagged/fuelux)
+* [DailyJS Datagrid and Flickr API Tutorial](http://dailyjs.com/2012/10/29/fuel-ux/)
+* [Dynamic Wizard Steps](http://www.robschmuecker.com/dynamic-steps-in-fuel-ux-wizard/)
