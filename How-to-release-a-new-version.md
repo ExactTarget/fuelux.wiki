@@ -22,7 +22,7 @@
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
 
-1. Push to `upstream:3.x`.
+1. Push to `git push origin 3.x`.
 
 1. Create tag locally. `git tag -a x.x.x -m 'vx.x.x'`. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
 
