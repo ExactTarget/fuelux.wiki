@@ -9,7 +9,7 @@
 
 1. `git checkout master && git pull origin master`
 
-1. `git checkout 3.x && git pull origin:3.x`
+1. `git checkout 3.x && git pull origin 3.x`
 
 1. `git merge master`
 
