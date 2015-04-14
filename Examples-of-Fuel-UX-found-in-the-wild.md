@@ -1,4 +1,4 @@
-The community is continue building. Here's a list of where Fuel UX can be found.
+Here's a list of where Fuel UX mentions can be found.
 
 * [Stack Overflow Questions](http://stackoverflow.com/questions/tagged/fuelux)
 * [bitHoud Repo Tracking](https://www.bithound.io/exacttarget/fuelux)
