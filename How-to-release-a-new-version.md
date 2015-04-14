@@ -38,7 +38,7 @@
 
 `github_changelog_generator --no-author --unreleased-only --compare-link`
 
-And you will need your [github token](https://github.com/settings/applications) `export CHANGELOG_GITHUB_TOKEN="your-40-digit-github-token"`
+And you will need to set your [github token](https://github.com/settings/applications) `export CHANGELOG_GITHUB_TOKEN="your-40-digit-github-token"`
 
 Write Github [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) for the tag, using this template:
 
