@@ -28,7 +28,7 @@
 
 1. Write release notes (see below).
 
-1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
+1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`. These [Ruby gem](https://skywinder.github.io/github-changelog-generator/) may be helpful.
 
 1. Announce
   * Tweet via @FuelUX account
@@ -48,7 +48,7 @@ Specify if it is a feature, bug fix, or feature _and_ bug fix release.
 
 (#ticketnumber and a human-readable description of the pull request, usually the pull request title. If the ticket title doesn't make sense, either edit the ticket directly, or provide an alternative title here. Be sure to include the name of the controls modified at the end in brackets.)
 
-    #700 - deselected and selected events added [tree] 
+    Deselected and selected events added [tree] #700
 
 ###  Bug Fixes
 
