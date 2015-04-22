@@ -17,7 +17,7 @@
 
 1. Check `dist` files visually to make sure comment banners have correct release version listed, and that `*.min` files are minified as expected.
 
-1. `git add dist && git add *.md && git add *.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
+1. `git add dist && git add ./*.md && git add ./*.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
       * Add modified release files. 
       * Commit with version number
       * Add version tag
