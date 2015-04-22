@@ -15,6 +15,8 @@
       * Merge local master into local 3.x
       * Updates the `package.json`, `bower.json`, and markdown files with the version. This will build and run all tests on the `dist` folder (including SauceLabs cross browser testing). You will need `SAUCE_API_KEY.yml`.
 
+1. Write release notes while waiting for tests to pass. `github_changelog_generator --no-author --unreleased-only --compare-link`
+
 1. Check `dist` files visually to make sure comment banners have correct release version listed, and that `*.min` files are minified as expected.
 
 1. `git add dist README.md DETAILS.md bower.json package.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
@@ -24,13 +26,12 @@
 
 1. Push to origin `git push origin 3.x`.
 
-1. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
-
-1. `git push origin 3.x:master && git checkout master && git pull origin master`
-      * Push 3.x to master if nothing new has been merged in and then return to starting place locally.
+1. `git push origin x.x.x && git push origin 3.x:master && git checkout master && git pull origin master`
+      * Publish tag to Github. The tag commit should exist in the major.x branch.
+      * Push 3.x to master if nothing new has been merged in
+      * Return to starting place locally
 
 1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux/`
-1. Write release notes (see below).
 
 1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
 
