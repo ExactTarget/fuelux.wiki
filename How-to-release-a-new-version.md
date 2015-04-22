@@ -29,7 +29,7 @@
 1. `git push origin 3.x:master && git checkout master && git pull origin master`
       * Push 3.x to master if nothing new has been merged in and then return to starting place locally.
 
-1. Upload contents of `dist` folder to Fuel CDN server via FTP.
+1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux/`
 1. Write release notes (see below).
 
 1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
