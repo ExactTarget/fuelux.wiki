@@ -22,7 +22,7 @@
       * Commit with version number
       * Add version tag
 
-1. Push to `git push origin 3.x`.
+1. Push to origin `git push origin 3.x`.
 
 1. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
 
