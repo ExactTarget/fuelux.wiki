@@ -26,7 +26,7 @@
 
 1. Publish tag to Github: `git push origin x.x.x`. The tag commit should exist in the major.x branch.
 
-1. `git push origin master && git checkout master && git pull origin master`
+1. `git push origin 3.x:master && git checkout master && git pull origin master`
       * Push 3.x to master if nothing new has been merged in and then return to starting place locally.
 
 1. Upload contents of `dist` folder to Fuel CDN server via FTP.
