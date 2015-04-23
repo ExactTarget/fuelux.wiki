@@ -8,6 +8,7 @@ Here's a list of where Fuel UX can be found.
 * [Pairing w/ FormValidation plugin](http://formvalidation.io/examples/fuel-ux/)
 
 ### v 2.*
+* [Pluralsight: jQuery Forms with Bootstrap 3](http://www.pluralsight.com/courses/jquery-forms-bootstrap3) - mentions 2 and upcoming version Fuel UX 3
 * [Pay Theme using Datagrid, Form Elements, and Wizard](https://wrapbootstrap.com/theme/adminflare-WB0246423)
 * [Tutorial from Middle Tier Dev](http://erjjones.github.io/blog/FuelUX-a-library-that-extends-twitter-bootstrap/)
 * [Bootply Include (bootstrap sandbox)](http://www.bootply.com/tagged/fuelux)
