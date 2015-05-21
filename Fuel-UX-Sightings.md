@@ -6,8 +6,7 @@ Here's a list of where Fuel UX can be found.
 * [cdnjs](http://cdnjs.com/libraries/fuelux)
 * [YouTube Bootstrap Tutorial For Beginners](https://www.youtube.com/watch?v=GJOC2PsHsvg)
 * [Pairing w/ FormValidation plugin](http://formvalidation.io/examples/fuel-ux/)
-* [Form Validation Tutorial](http://formvalidation.io/examples/fuel-ux/)
-* [Wizard Validation Tutorial](http://formvalidation.io/examples/fuel-ux-wizard/)
+* [Wizard Paired w/ FormValidation](http://formvalidation.io/examples/fuel-ux-wizard/)
 
 ### v 2.*
 * [Pluralsight: jQuery Forms with Bootstrap 3](http://www.pluralsight.com/courses/jquery-forms-bootstrap3) - mentions 2 and upcoming version Fuel UX 3
