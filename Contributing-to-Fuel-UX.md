@@ -5,7 +5,7 @@ Before writing code for a new feature, please [search for issues](https://github
 1. [Fork the Fuel UX repository](https://github.com/ExactTarget/fuelux/fork) and make your changes. Please add unit tests for new or changed functionality. Unit tests are found in `/test`.
 1. Run `grunt` to lint and unit test your changes. Run `grunt serve` and visit `http://localhost:8000/test/fuelux.html` for information on failing unit tests.
 1. [Sync your fork](https://help.github.com/articles/syncing-a-fork/) with the upstream repo.
-1. Commit your changes. Please do not commit files within ````/dist````. Rebase and squash into a single commit if it makes sense to.
+1. Commit your changes. Please do not commit files within ````/dist````. Rebase and squash into a single commit if it makes sense to. Please do not commit "WIP", "part 1", "part 2" labeled commits.
 1. Push to your forked repo and submit a pull request to master. For help, visit GitHub's [using pull requests](https://help.github.com/articles/using-pull-requests)
 
 See [our style guide](https://github.com/ExactTarget/javascript) for lint errors/warnings). If you are new to git, please review [our git commit conventions](https://github.com/ExactTarget/fuelux/wiki/Fuel-UX-Git-and-GitHub-Conventions)
