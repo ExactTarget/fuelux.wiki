@@ -7,33 +7,18 @@
       * Bump any open tickets to the next version.
       * Mark the current release milestone as closed.
 
-1. `git checkout master && git pull origin master && git checkout 3.x && git pull origin 3.x && git merge master && grunt release`
-      * Checkout master
-      * Pull master branch from origin
-      * Checkout 3.x (stable branch)
-      * Pull 3.x branch from origin
-      * Merge local master into local 3.x
+1. `grunt release`
+      * Creates a new release branch from remote master
+      * Builds dist
       * Updates the `package.json`, `bower.json`, and markdown files with the version. This will build and run all tests on the `dist` folder (including SauceLabs cross browser testing). You will need `SAUCE_API_KEY.yml`.
-
-1. Write release notes while waiting for tests to pass (see below). `github_changelog_generator --no-author --unreleased-only --compare-link`
-
-1. Check `dist` files visually to make sure comment banners have correct release version listed, and that `*.min` files are minified as expected.
-
-1. `git add dist README.md DETAILS.md bower.json package.json && git commit -m 'release x.x.x' && git tag -a x.x.x -m 'vx.x.x'`
-      * Add modified release files. 
-      * Commit with version number
-      * Add version tag
-
-1. Push to origin `git push origin 3.x`.
-
-1. `git push origin x.x.x && git push origin 3.x:master && git checkout master && git pull origin master`
-      * Publish tag to Github. The tag commit should exist in the major.x branch.
-      * Push 3.x to master if nothing new has been merged in
-      * Return to starting place locally
-
-1. Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux/ && mv x.x.x dist`
-
-1. Run `npm publish` using the fuelux profile.
+      * Adds modified release files. 
+      * Commits with version number
+      * Adds version tag
+      * Pushes to origin `git push origin 3.x`.
+      * Publishes tag to Github. The tag commit should exist in the major.x branch.
+      * Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux/ && mv x.x.x dist`
+      * Pushes 3.x to master if nothing new has been merged in
+      * Run `npm publish` using the fuelux profile.
 
 1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
 
