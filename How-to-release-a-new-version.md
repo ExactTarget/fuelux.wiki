@@ -18,7 +18,7 @@
       * Publishes tag to Github. The tag commit should exist in the major.x branch.
       * Upload contents of `dist` folder to Fuel CDN server via SFTP: `mv dist x.x.x && scp -i ~/.ssh/fuelcdn -r x.x.x/ [user@domain]:/[id]/fuelux/ && mv x.x.x dist`
       * Pushes 3.x to master if nothing new has been merged in
-      * Run `npm publish` using the fuelux profile.
+      * Run `npm publish` using the fuelux profile (contact another maintainer for credentials).
 
 1. Pull the `gh-pages` branch and `bower update` [Fuel UX documentation](http://getfuelux.com/). Commit all updated assets and push to `upstream`.
 
