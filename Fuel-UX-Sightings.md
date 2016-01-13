@@ -18,3 +18,4 @@ Here's a list of where Fuel UX can be found.
 * [Bootply Include (bootstrap sandbox)](http://www.bootply.com/tagged/fuelux)
 * [DailyJS Datagrid and Flickr API Tutorial](http://dailyjs.com/2012/10/29/fuel-ux/)
 * [Dynamic Wizard Steps](http://www.robschmuecker.com/dynamic-steps-in-fuel-ux-wizard/)
+* [Tutorialzine: 50 Must-have plugins for extending Twitter Bootstrap](http://tutorialzine.com/2013/07/50-must-have-plugins-for-extending-twitter-bootstrap/)
