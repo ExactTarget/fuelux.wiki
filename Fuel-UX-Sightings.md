@@ -10,6 +10,7 @@ Here's a list of where Fuel UX can be found.
 * [50+ of the best additions to the Bootstrap] (http://habrahabr.ru/company/dataart/blog/258301/)
 * [jQuery Plugins - Fuel UX](http://jquery-plugins.net/fuel-ux-extends-bootstrap-with-additional-jquery-plugins)
 * [SitePoint: Top 10 Front-End Development Frameworks](http://www.sitepoint.com/top-10-front-end-development-frameworks/)
+* [Webdesigner Depot: The ultimate guide to Bootstrap](http://www.webdesignerdepot.com/2014/10/the-ultimate-guide-to-bootstrap/)
 
 
 ### v 2.*
