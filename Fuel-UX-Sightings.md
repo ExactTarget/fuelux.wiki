@@ -9,6 +9,7 @@ Here's a list of where Fuel UX can be found.
 * [Wizard Paired w/ FormValidation](http://formvalidation.io/examples/fuel-ux-wizard/)
 * [50+ of the best additions to the Bootstrap] (http://habrahabr.ru/company/dataart/blog/258301/)
 * [jQuery Plugins - Fuel UX](http://jquery-plugins.net/fuel-ux-extends-bootstrap-with-additional-jquery-plugins)
+* [SitePoint: Top 10 Front-End Development Frameworks](http://www.sitepoint.com/top-10-front-end-development-frameworks/)
 
 
 ### v 2.*
