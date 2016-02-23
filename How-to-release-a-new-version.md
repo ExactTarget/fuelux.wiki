@@ -4,7 +4,7 @@
 
 1. Update GitHub issue tracker for release. Use clear, obvious language for pull request titles. Modify if necessary.
       * Create a milestone in GitHub for the next version.
-      * Move any open tickets to the next version.
+      * Move any open tickets to the next milestone (or backlog).
       * Mark the current release milestone as closed.
 
 1. `grunt release`
