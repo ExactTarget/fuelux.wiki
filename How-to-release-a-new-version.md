@@ -71,7 +71,9 @@ Creating [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) can
 #### Fully Manual
 Don't do this. Use the Ruby Gem.
 
-If for some reason you can't use the Ruby Gem, here's the process for doing it manually. But don't do it. Fix your setup so you can use the Ruby Gem:
+If for some reason you can't use the Ruby Gem, here's the process for doing it manually. But don't do it. Fix your setup so you can use the Ruby Gem.
+
+Steps involved:
 
 - [ ] Pull Requests & Issues closed within milestone
       `https://github.com/exacttarget/fuelux/issues?q=milestone:x.x.x`
