@@ -69,7 +69,9 @@ Creating [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) can
 - [ ] Run `grunt prompt:generatelogsmanually`
 
 #### Fully Manual
-If you want to be a rebel, make more work for yourself, and get practice towards becoming America's Next Great Author™ you can write release notes by hand using this template:
+Don't do this. Use the Ruby Gem.
+
+If for some reason you can't use the Ruby Gem, here's the process for doing it manually. But don't do it. Fix your setup so you can use the Ruby Gem:
 
 - [ ] Pull Requests & Issues closed within milestone
       `https://github.com/exacttarget/fuelux/issues?q=milestone:x.x.x`
