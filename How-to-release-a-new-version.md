@@ -39,7 +39,7 @@ It is strongly recommended you do the following prior to actually releasing:
       - [ ] 4d. Push to `upstream`.
 
 - [ ] 5. Update Fuel UX Site
-- [ ] 6. Update MC Theme
+- [ ] 6. [Update MC Theme] (https://github.com/ExactTarget/fuelux-mctheme/wiki/How-to-release-a-new-version)
 - [ ] 7. Update Rucksack
 - [ ] 8. Update Fusion
 - [ ] 9. Announce
