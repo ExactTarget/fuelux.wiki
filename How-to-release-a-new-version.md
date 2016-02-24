@@ -22,7 +22,7 @@
       * Runs `npm publish` using the fuelux profile (**contact another maintainer for credentials**).
       * (with prompt) Runs Ruby Gem described below for Release Notes.
 - [ ] 3. Create Release Notes for release and publish
-
+        ![Draft release, copy/paste output from Ruby Gem, Publish](https://www.dropbox.com/s/rageu5r29ifswgu/publish_release_notes.gif?dl=0)
 - [ ] 4. Update getfuelux.com
       - [ ] 4a. Checkout the `gh-pages` branch.
       - [ ] 4b. Run `bower update`. 
