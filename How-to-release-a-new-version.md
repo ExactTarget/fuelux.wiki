@@ -1,4 +1,13 @@
-[optional] Update dependencies to latest version and test build process: 
+## Prerequisites 
+It is strongly recommended you do the following prior to actually releasing:
+- [ ] Update dependencies to latest version as appropriate
+- [ ] Test
+    - [ ] `grunt test`
+    - [ ] Test on Fuel UX Site
+        - [ ]`grunt dist`
+        - [ ] copy dist into fuelux-site
+        - [ ] `gulp release`
+        - [ ] check all known affected controls on dev instance of Fuel UX site on Heroku
 
 ##How to release
 
