@@ -8,7 +8,7 @@ It is strongly recommended you do the following prior to actually releasing:
         - [ ] copy dist into fuelux-site
         - [ ] `gulp release`
         - [ ] check all known affected controls on dev instance of Fuel UX site on Heroku
-- [ ] Read this entire document including [Release Notes Prerequisites](https://github.com/ExactTarget/fuelux/wiki/How-to-release-a-new-version#prerequisites-1)
+- [ ] Read this entire document including [Release Notes Prerequisites](https://github.com/ExactTarget/fuelux/wiki/How-to-release-a-new-version#prerequisites-1). You may need SauceLabs, FuelCDN, NPM, Twitter, Browserstack, Aloha SSO, and TravisCI credentials in order to release
 
 ##How to release
 
