@@ -4,7 +4,7 @@ It is strongly recommended you do the following prior to actually releasing:
 - [ ] Test
     - [ ] `grunt test`
     - [ ] Test on Fuel UX Site
-        - [ ]`grunt dist`
+        - [ ] `grunt dist`
         - [ ] copy dist into fuelux-site
         - [ ] `gulp release`
         - [ ] check all known affected controls on dev instance of Fuel UX site on Heroku
