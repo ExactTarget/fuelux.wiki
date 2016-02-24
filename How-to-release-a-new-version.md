@@ -44,7 +44,7 @@ It is strongly recommended you do the following prior to actually releasing:
 - [ ] 8. Update Fusion
 - [ ] 9. Announce
       - [ ] 9a. Tweet via @FuelUX account
-      - [ ] 9b. Post to Chatter
+      - [ ] 9b. Post to Chatter in the Fuel UX Group
 
 ##Release Notes
 
