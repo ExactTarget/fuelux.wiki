@@ -53,22 +53,26 @@ Release notes are generated automagically using [this Ruby gem](https://skywinde
 Creating [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) can either be done as part of the release (by saying yes to the prompt) or manually afterwards.
 
 #### During Release
-Just say "yes" when prompted.
+- [ ] Say "yes" when prompted.
 
 #### Manually
-Run `grunt prompt:generatelogsmanually`
+- [ ] Run `grunt prompt:generatelogsmanually`
 
 #### Fully Manual
 If you want to be a rebel, make more work for yourself, and get practice towards becoming America's Next Great Author™ you can write release notes by hand using this template:
 
-```
-- Pull Requests within milestone
-    - `https://github.com/exacttarget/fuelux-mctheme/issues?q=milestone:x.x.x+is:pr`
+- [ ] Pull Requests & Issues closed within milestone
+      `https://github.com/exacttarget/fuelux/issues?q=milestone:x.x.x`
+    - [ ] Copy/Paste title and link for each issue into appropriate area of template
+- [ ] Fill in release description
+- [ ] Fill in Release Type
+- [ ] Fill in upgrade notes
 
-(and anything important about this release)
+```
+[description of release]
 
 ### Release type
-Specify if it is a feature, bug fix, or feature _and_ bug fix release.
+[Specify if it is a feature, bug fix, or feature _and_ bug fix release.]
 
 ### New features and improvements
 
