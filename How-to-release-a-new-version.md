@@ -3,12 +3,13 @@ It is strongly recommended you do the following prior to actually releasing:
 - [ ] Update dependencies to latest version as appropriate
 - [ ] Test
     - [ ] `grunt test`
-    - [ ] Test on Fuel UX Site
+    - [ ] Generate test distribution package for use on the Fuel UX Site
         - [ ] `grunt dist`
-        - [ ] copy dist into fuelux-site
+        - [ ] Copy the created `dist/` directory to the fuelux-site project, replacing `node_modules/fuelux/dist/`
+    - [ ] Test on Fuel UX Site
         - [ ] `gulp release`
-        - [ ] check all known affected controls on dev instance of Fuel UX site on Heroku
-- [ ] Read this entire document including [Release Notes Prerequisites](https://github.com/ExactTarget/fuelux/wiki/How-to-release-a-new-version#prerequisites-1). You may need SauceLabs, FuelCDN, NPM, Twitter, Browserstack, Aloha SSO, and TravisCI credentials in order to release.
+        - [ ] Check all known affected controls on dev instance of Fuel UX site on Heroku
+- [ ] Read this entire document including [Release Notes Prerequisites](#prerequisites-1). You may need SauceLabs, FuelCDN, NPM, Twitter, Browserstack, Aloha SSO, and TravisCI credentials in order to release.
 
 ##How to release
 
