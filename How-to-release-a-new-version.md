@@ -69,7 +69,7 @@ Here's how:
 
 ### Creating Release Notes
 
-Creating [release notes](https://github.com/exacttarget/fuelux-mctheme/tags) can either be done as part of the release (by saying yes to the prompt) or manually afterwards.
+Creating [release notes](https://github.com/exacttarget/fuelux/tags) can either be done as part of the release (by saying yes to the prompt) or manually afterwards.
 
 #### During Release
 - [ ] Say "yes" when prompted.
