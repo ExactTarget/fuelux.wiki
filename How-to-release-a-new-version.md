@@ -53,7 +53,7 @@ Release notes are generated automagically using [this Ruby gem](https://skywinde
 
 ### Prerequisites
 - [ ] Create a [github token](https://github.com/settings/tokens) for the changelog generator
-- [ ] Copy `GITHUB_TOKEN.json.tempalte` to `GITHUB_TOKEN.json` (`GITHUB_TOKEN.json` is git ignored)
+- [ ] Copy `GITHUB_TOKEN.json.template` to `GITHUB_TOKEN.json` (`GITHUB_TOKEN.json` is git ignored)
 - [ ] Fill the `token` variable in GITHUB_TOKEN.json with the token you just created.
 - [ ] Install Ruby
 - [ ] [Install the gem](https://skywinder.github.io/github-changelog-generator/#installation) `[sudo] gem install github_changelog_generator`
