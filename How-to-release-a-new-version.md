@@ -52,11 +52,20 @@ It is strongly recommended you do the following prior to actually releasing:
 Release notes are generated automagically using [this Ruby gem](https://skywinder.github.io/github-changelog-generator/). 
 
 ### Prerequisites
-- [ ] Create a [github token](https://github.com/settings/tokens) for the changelog generator
+- [ ] Create a [GitHub token](#creating-a-github-token) for the changelog generator, be sure to make note of the token that is created, because you'll need it :smile: 
 - [ ] Copy `GITHUB_TOKEN.json.template` to `GITHUB_TOKEN.json` (`GITHUB_TOKEN.json` is git ignored)
 - [ ] Fill the `token` variable in GITHUB_TOKEN.json with the token you just created.
 - [ ] Install Ruby
 - [ ] [Install the gem](https://skywinder.github.io/github-changelog-generator/#installation) `[sudo] gem install github_changelog_generator`
+
+#### Creating a GitHub token
+
+GitHub only allows only 50 unauthenticated requests per hour. 
+Therefore, it's recommended to run this script with authentication by using a **token**.
+
+Here's how:
+
+- [Generate a token here](https://github.com/settings/tokens/new?description=GitHub%20Changelog%20Generator%20token) - you only need "repo" scope for private repositories
 
 ### Creating Release Notes
 
