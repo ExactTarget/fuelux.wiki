@@ -1,5 +1,5 @@
 ## Prerequisites 
-It is strongly recommended you do the following prior to actually releasing:
+
 - [ ] Update dependencies to latest version as appropriate
 - [ ] Test
     - [ ] `grunt test`
